@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "warm-minimal-themes",
+  "displayName": "Warm Minimal Themes",
+  "version": "1.0.0",
+  "description": "Four toned-down, low-contrast paired Dark and Light UI themes with matte charcoal and warm parchment surfaces—no pitch black, no harsh glare.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Make Terracotta Atelier Dark slightly warmer and softer",
+    "Add a fifth low-contrast theme with dusty rose accents",
+    "Adjust the code syntax colors in Warm Stone to be even more muted"
+  ],
+  "author": {
+    "name": "syyzit",
+    "url": "https://github.com/syyzit"
+  },
+  "homepage": "https://github.com/syyzit/warm-minimal-themes",
+  "repository": "https://github.com/syyzit/warm-minimal-themes",
+  "license": "MIT",
+  "keywords": [
+    "themes",
+    "dark-theme",
+    "light-theme",
+    "low-contrast",
+    "warm",
+    "minimal"
+  ]
+}
